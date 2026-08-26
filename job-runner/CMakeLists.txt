@@ -37,7 +37,7 @@ if(BUILD_TESTING AND JOB_RUNNER_BUILD_TESTS)
   add_executable(job_runner_test_workload examples/test_workload.cpp)
   target_compile_features(job_runner_test_workload PRIVATE cxx_std_20)
 
-  add_test(NAME unit COMMAND job_runner_unit_tests)
+  add_test(NAME job_runner_unit COMMAND job_runner_unit_tests)
 
   find_program(BASH_PROGRAM bash REQUIRED)
   set(TEST_OUTPUT_DIR "${CMAKE_CURRENT_BINARY_DIR}/integration-output")

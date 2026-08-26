@@ -42,7 +42,7 @@ if(BUILD_TESTING AND KVSTORE_BUILD_TESTS)
     target_compile_options(kvstore_unit_tests PRIVATE ${KVSTORE_WARNING_FLAGS})
   endif()
 
-  add_test(NAME unit COMMAND kvstore_unit_tests)
+  add_test(NAME kvstore_unit COMMAND kvstore_unit_tests)
 
   find_program(BASH_PROGRAM bash REQUIRED)
   add_test(
